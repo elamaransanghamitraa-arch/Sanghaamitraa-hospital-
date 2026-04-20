@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanghamitraa Hospital</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f4f7;
+}
+
+/* TOP HERO */
+.hero {
+  background: linear-gradient(135deg, #1e90ff, #2563eb);
+  color: white;
+  padding: 30px 20px;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
+
+.hero h1 {
+  margin: 10px 0;
+  font-size: 28px;
+}
+
+.hero p {
+  opacity: 0.9;
+}
+
+/* CARD STYLE */
+.card {
+  background: white;
+  margin: 15px;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* BUTTON */
+.btn {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #0f172a;
+  color: white;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+/* INPUT */
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+/* SECTION TITLE */
+.section-title {
+  font-size: 22px;
+  margin: 20px;
+}
+
+/* REVIEW CARD */
+.review {
+  display: flex;
+  gap: 10px;
+}
+
+.circle {
+  width: 40px;
+  height: 40px;
+  background: #dbeafe;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.small {
+  color: gray;
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <p>Advanced Care, Personal Touch</p>
+  <h1>Sanghamitraa Hospital</h1>
+  <p>Cuddalore's Premier Center for Lung & Vascular Care</p>
+</div>
+
+<!-- CONTACT CARDS -->
+<div class="card">📞 Call Mobile<br><b>+91 97519 24112</b></div>
+<div class="card">☎ Call Landline<br><b>04142 224112</b></div>
+<div class="card">📍 Get Directions<br><b>View on Maps</b></div>
+
+<div class="card" style="background:#0f172a; color:white;">
+  ✉ Email Us<br><b>lungandvascular@gmail.com</b>
+</div>
+
+<div class="card" style="background:linear-gradient(135deg,#1e90ff,#2563eb); color:white;">
+  🌐 Visit Website<br><b>sanghamitraahospital.com</b>
+</div>
+
+<!-- BOOK APPOINTMENT -->
+<div class="card">
+  <h2>Book Appointment</h2>
+
+  <label>Patient Name</label>
+  <input placeholder="Enter full name">
+
+  <label>Phone Number</label>
+  <input placeholder="+91 98765 43210">
+
+  <label>Department</label>
+  <select>
+    <option>Select specialty</option>
+    <option>General</option>
+    <option>Pulmonology</option>
+  </select>
+
+  <label>Preferred Date</label>
+  <input type="date">
+
+  <label>Reason for Visit</label>
+  <textarea placeholder="Briefly describe..."></textarea>
+
+  <button class="btn">Confirm Appointment</button>
+</div>
+
+<!-- EXPERIENCE -->
+<h2 class="section-title">Patient Experiences</h2>
+
+<div class="card">
+  <h3>Write a Review</h3>
+
+  <label>Your Name</label>
+  <input placeholder="John Doe">
+
+  <label>Your Review</label>
+  <textarea placeholder="Tell us about your experience..."></textarea>
+
+  <button class="btn">Submit Review</button>
+</div>
+
+<!-- REVIEWS -->
+<h2 class="section-title">Recent Patient Stories</h2>
+
+<div class="card review">
+  <div class="circle">P</div>
+  <div>
+    <b>Priya</b><br>
+    <span class="small">2 months ago ⭐⭐⭐⭐⭐</span>
+    <p>"Excellent treatment and friendly staff."</p>
+  </div>
+</div>
+
+<div class="card review">
+  <div class="circle">R</div>
+  <div>
+    <b>Ramesh</b><br>
+    <span class="small">2 months ago ⭐⭐⭐⭐⭐</span>
+    <p>"Very good hospital and caring doctors."</p>
+  </div>
+</div>
+
+</body>
+</html>
